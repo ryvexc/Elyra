@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "figcraft": {
+      "command": "/Users/ryve/.local/bin/figcraft-cli",
+      "args": ["mcp"]
+    },
+    "figcraft-app": {
+      "command": "/Users/ryve/.local/bin/figcraft-cli",
+      "args": ["mcp", "--attach", "7979"]
+    }
+  }
+}
