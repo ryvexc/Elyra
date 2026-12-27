@@ -1,5 +1,5 @@
 name: elyra_pos_v1
-description: "A new Flutter project."
+description: "ElyraPOS — Multi-plan Point of Sales application (Standard, PRO, LITE)."
 publish_to: 'none'
 version: 0.1.0+1
 
@@ -17,3 +17,32 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/images/
+  fonts:
+    - family: Academico
+      fonts:
+        - asset: assets/fonts/Academico-Regular.otf
+          weight: 400
+        - asset: assets/fonts/Academico-Italic.otf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/Academico-Bold.otf
+          weight: 700
+        - asset: assets/fonts/Academico-BoldItalic.otf
+          weight: 700
+          style: italic
+    - family: AnthropicSansDisplay
+      fonts:
+        - asset: assets/fonts/AnthropicSans-Display-Light-Static.otf
+          weight: 300
+        - asset: assets/fonts/AnthropicSans-Display-Regular-Static.otf
+          weight: 400
+        - asset: assets/fonts/AnthropicSans-Display-Medium-Static.otf
+          weight: 500
+        - asset: assets/fonts/AnthropicSans-Display-Semibold-Static.otf
+          weight: 600
+        - asset: assets/fonts/AnthropicSans-Display-Bold-Static.otf
+          weight: 700
+        - asset: assets/fonts/AnthropicSans-Display-Extrabold-Static.otf
+          weight: 800
